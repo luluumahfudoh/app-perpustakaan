@@ -33,7 +33,7 @@
             <div class="error">{{ $message }}</div>
         @enderror
 
-        <label for="user_id">Petugas</label>
+        <!-- <label for="user_id">Petugas</label>
         <select name="user_id" id="user_id">
             <option value="">-- Pilih Petugas --</option>
             @foreach ($users as $user)
@@ -41,7 +41,10 @@
                     {{ $user['name'] }}
                 </option>
             @endforeach
-        </select>
+        </select> -->
+
+        <p><em>Petugas pencatat: {{ auth()->user()->name }} (otomatis dari akun yang login).</em></p>
+        
         @error('user_id')
             <div class="error">{{ $message }}</div>
         @enderror
